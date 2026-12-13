@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GluKoi, a case by Antônio Meneses</title>
+    <meta name="description" content="An app that helps people with celiac disease find safe places to eat. A university project." />
+    <meta name="theme-color" content="#F5EEDD" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="alternate" hreflang="pt-BR" href="../glukoi.html" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="nav">
+      <div class="wrap">
+        <a class="brand" href="index.html">Antônio Meneses</a>
+        <nav class="menu" aria-label="Sections">
+          <a href="index.html#projects" aria-current="page">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="lang" href="../glukoi.html" hreflang="pt-BR" lang="pt-BR" aria-label="Ler em português">PT</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="wrap case-hero">
+        <a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow">Case 03</p>
+        <h1 class="display case-title">GluKoi</h1>
+        <p class="lead">An app that helps people with celiac disease find safe places to eat.</p>
+        <dl class="sheet">
+          <div><dt>Year</dt><dd>Second half of 2026</dd></div>
+          <div><dt>Type</dt><dd>University project, for the UX and UI Design course</dd></div>
+          <div><dt>Role</dt><dd>Research, flows, wireframes, interface and prototype</dd></div>
+          <div><dt>Tools</dt><dd>Figma and Claude Code</dd></div>
+          <div><dt>Team</dt><dd>Ana Rute, Antônio, Marcos Vinícius and Rafael</dd></div>
+        </dl>
+        <div class="case-cover">
+          <div class="panel panel-glukoi">
+            <img class="phone" src="../assets/img/glukoi-login.png" alt="GluKoi sign-in screen" />
+            <img class="phone" src="../assets/img/glukoi-home.png" alt="GluKoi home screen" />
+            <img class="phone" src="../assets/img/glukoi-explorar.png" alt="Screen for exploring restaurants" />
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap">
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">The problem</p>
+            <h2 class="display">Eating out without knowing if it's safe.</h2>
+          </div>
+          <div>
+            <p>For people with celiac disease, eating out is risky because of cross-contamination, which happens in the kitchen, where no one can see it. GluKoi brings this community together to rate restaurants by how carefully they prepare food.</p>
+            <p>The name blends gluten with koi, from koinótita, which means community in Greek.</p>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">A design choice</p>
+            <h2 class="display">Show where each piece of information comes from.</h2>
+          </div>
+          <div>
+            <p>In the food preparation section, each item shows where the information came from, so people can decide how much to trust it.</p>
+            <ul class="levels">
+              <li><span class="n">[01]</span><span><strong>Declared:</strong> provided by the restaurant itself.</span></li>
+              <li><span class="n">[02]</span><span><strong>Reported by the community:</strong> shared by people who have been there.</span></li>
+              <li><span class="n">[03]</span><span><strong>Unconfirmed:</strong> not verified yet.</span></li>
+            </ul>
+            <p>Each dietary restriction also got its own color, so it can be recognized at a glance.</p>
+            <div class="gallery g-3 phones">
+              <figure><img src="../assets/img/glukoi-seletividades.png" alt="Screen for choosing dietary restrictions" loading="lazy" /><figcaption>Choosing dietary restrictions</figcaption></figure>
+              <figure><img src="../assets/img/glukoi-restaurante.png" alt="A restaurant page" loading="lazy" /><figcaption>The restaurant page</figcaption></figure>
+              <figure><img src="../assets/img/glukoi-discussao.png" alt="The discussion under a review" loading="lazy" /><figcaption>A review becomes a conversation</figcaption></figure>
+            </div>
+            <p class="note">The app is in Portuguese. Screens show sample data.</p>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">Where AI came in</p>
+            <h2 class="display">The sketches came off the whiteboard.</h2>
+          </div>
+          <div>
+            <p>I used Claude Code to bring the sketches into Figma faster. The design decisions stayed with me.</p>
+            <div class="gallery g-2">
+              <figure><img src="../assets/img/glukoi-quadro-wireframes.jpg" alt="Photo of the whiteboard with the low-fidelity wireframes" loading="lazy" /><figcaption>The low-fidelity wireframes, on the whiteboard.</figcaption></figure>
+              <figure><img src="../assets/img/glukoi-quadro-fluxos.jpg" alt="Photo of the whiteboard with the sign-in flows" loading="lazy" /><figcaption>The sign-in flows, on the whiteboard.</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">How I split the work</p>
+            <h2 class="display">What was mine and what was the AI's.</h2>
+          </div>
+          <div>
+            <p>I drew the low-fidelity wireframes on the whiteboard and defined the references, the color palette and the typography.</p>
+            <p>From there, Claude Code assembled the screens in Figma. When the first version felt too mechanical, I directed what brought it to life: the animated opening, the confetti when a review is published and the spring transitions.</p>
+            <p>I also took care of the wording, like using “lactose intolerant” for people and “lactose-free” for restaurants.</p>
+            <div class="gallery g-3 phones">
+              <figure><img src="../assets/img/glukoi-adicionar.png" alt="Screen for adding a review" loading="lazy" /></figure>
+              <figure><img src="../assets/img/glukoi-publicado.png" alt="The published review" loading="lazy" /></figure>
+              <figure><img src="../assets/img/glukoi-resposta.png" alt="A reply in the discussion" loading="lazy" /></figure>
+            </div>
+            <p class="note">The result in Figma: adding a review, the published review and a reply in the discussion.</p>
+          </div>
+        </section>
+
+        <a class="next" href="sopec.html">
+          <p class="eyebrow">Back to the first case</p>
+          <p class="display">Sopec →</p>
+        </a>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <span>Antônio Meneses, Aracaju, 2026</span>
+        <a href="index.html#contact">Get in touch →</a>
+      </div>
+    </footer>
+    <script src="../assets/js/site.js"></script>
+  </body>
+</html>
