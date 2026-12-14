@@ -1320,3 +1320,40 @@ figcaption {
     margin-left: -10px;
   }
 }
+
+/* Elmoo */
+.panel-elmoo {
+  background: linear-gradient(160deg, #f26a5a, #c8261a);
+  align-items: flex-end;
+}
+.panel-elmoo .screen {
+  width: 62%;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 20px 40px -20px rgba(70, 10, 5, 0.55);
+}
+.panel-elmoo .phone {
+  width: 21%;
+}
+.case-cover .panel-elmoo .screen {
+  width: 72%;
+}
+.case-cover .panel-elmoo .phone {
+  width: 19%;
+}
+.logo-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff8f2;
+  border-radius: var(--radius);
+  padding: clamp(32px, 6vw, 72px);
+}
+.logo-card img {
+  width: min(280px, 60%);
+  box-shadow: none;
+}
+@media (max-width: 860px) {
+  .case-cover .panel-elmoo .phone {
+    width: 24%;
+  }
+}
