@@ -992,6 +992,11 @@ a {
   width: 84px;
   height: 84px;
   border-radius: 50%;
+  /* contorno para a cor clara não sumir no fundo creme */
+  box-shadow: inset 0 0 0 1.5px rgba(29, 43, 54, 0.3);
+}
+.swatch {
+  color: var(--ink);
 }
 .gallery {
   display: grid;
@@ -1438,4 +1443,10 @@ figcaption {
 }
 .block-flow .block-label {
   position: static;
+}
+.logo-card {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.logo-card-red {
+  box-shadow: none;
 }
