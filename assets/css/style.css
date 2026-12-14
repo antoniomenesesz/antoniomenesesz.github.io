@@ -1349,11 +1349,93 @@ figcaption {
   padding: clamp(32px, 6vw, 72px);
 }
 .logo-card img {
-  width: min(280px, 60%);
+  width: min(340px, 78%);
   box-shadow: none;
 }
 @media (max-width: 860px) {
   .case-cover .panel-elmoo .phone {
     width: 24%;
   }
+}
+
+/* Fluxo do Elmoo */
+.flow {
+  margin: 24px 0 8px;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  background: #fffaf3;
+  border: 1px solid var(--line);
+  padding: 16px;
+}
+.flow:focus-visible {
+  outline: 2px solid var(--venice, #16587b);
+  outline-offset: 3px;
+}
+.flow-svg {
+  display: block;
+  min-width: 880px;
+  width: 100%;
+  height: auto;
+  font-family: Inter, sans-serif;
+}
+.flow-svg .lane {
+  fill: #f3ebdd;
+}
+.flow-svg .lane-entrega {
+  fill: #fbe7e1;
+}
+.flow-svg .lane-name {
+  font-size: 13px;
+  font-weight: 700;
+  fill: #16587b;
+  letter-spacing: 0.02em;
+}
+.flow-svg .step rect {
+  fill: #fff;
+  stroke: #16587b;
+  stroke-width: 1.5;
+}
+.flow-svg .s1 rect {
+  stroke: #e52f1d;
+}
+.flow-svg .step text {
+  font-size: 14px;
+  font-weight: 600;
+  fill: #1d2a33;
+}
+.flow-svg .step .num {
+  font-size: 10.5px;
+  font-weight: 700;
+  fill: #84b3ce;
+}
+.flow-svg .s1 .num {
+  fill: #e52f1d;
+}
+.flow-svg .arrow {
+  fill: none;
+  stroke: #16587b;
+  stroke-width: 1.5;
+}
+.flow-svg .loop {
+  stroke-dasharray: 5 5;
+}
+.flow-svg .loop-label {
+  font-size: 12px;
+  font-style: italic;
+  fill: #16587b;
+}
+.logo-card-red {
+  background: #e52f1d;
+}
+.logo-card-red img {
+  width: min(190px, 52%);
+}
+.flow-full {
+  grid-column: 1 / -1;
+}
+.flow-full .flow-svg {
+  min-width: 960px;
+}
+.block-flow .block-label {
+  position: static;
 }

@@ -33,9 +33,10 @@
         <h1 class="display case-title">Elmoo</h1>
         <p class="lead">A system that helps restaurants manage their own delivery riders, from the shift to the payout.</p>
         <dl class="sheet">
+          <div><dt>Year</dt><dd>2026</dd></div>
           <div><dt>Status</dt><dd>In development, being tested with 3 businesses</dd></div>
           <div><dt>Role</dt><dd>Visual identity and UI/UX</dd></div>
-          <div><dt>Screens</dt><dd>Store dashboard and rider app</dd></div>
+          <div><dt>Screens</dt><dd>Store dashboard, in-store TV and rider app</dd></div>
           <div><dt>Team</dt><dd>With the development team</dd></div>
         </dl>
         <div class="case-cover">
@@ -48,36 +49,164 @@
 
       <div class="wrap">
         <section class="block reveal">
+          <div class="block-label"><h2 class="display">The context</h2></div>
+          <div>
+            <p>A restaurant with its own delivery riders has a whole night to organize: who is on the schedule, who has arrived, who goes out first and how much each person is owed at the end. Elmoo was built for that, and I designed the brand and the screens.</p>
+            <h3 class="eyebrow">The goal</h3>
+            <p>Put the whole night in one place, from the shift to the payout, without changing how the store already pays its riders.</p>
+            <h3 class="eyebrow">Some of the areas in the system</h3>
+            <div class="cards">
+              <div class="card"><h3>Schedule</h3><p>The week's shift openings</p></div>
+              <div class="card"><h3>Counter</h3><p>The queue, who is out and who hasn't arrived</p></div>
+              <div class="card"><h3>In-store TV</h3><p>Whose turn it is and the check-in QR code</p></div>
+              <div class="card"><h3>Statement</h3><p>What each rider earned and has been paid</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block block-flow reveal">
           <div class="block-label">
-            <p class="eyebrow">The product</p>
-            <h2 class="display">Two sides of the same night.</h2>
+            <p class="eyebrow">The flow</p>
+            <h2 class="display">One night, from the shift to the payout.</h2>
           </div>
           <div>
-            <p>Elmoo is for restaurants that have their own delivery riders. It organizes the whole night: who is on the schedule, who has arrived, who goes out first and how much each person is owed. I designed the brand and the screens for both sides.</p>
-            <div class="cards">
-              <div class="card"><h3>The store</h3><p>posts shift openings, follows the dispatch queue and records the payout.</p></div>
-              <div class="card"><h3>The rider</h3><p>sees the shifts, checks in with the store's QR code and follows their statement on the phone.</p></div>
+            <p>Three screens work together: the store dashboard, the TV in the store and the rider's phone. The diagram below shows who does what at each moment of the night.</p>
+          </div>
+          <div class="flow-full">
+            <div class="flow" tabindex="0" role="group" aria-label="The flow of one night">
+<svg class="flow-svg" viewBox="0 0 1484 286" role="img" aria-labelledby="fluxo-titulo" xmlns="http://www.w3.org/2000/svg">
+<title id="fluxo-titulo">How a night works in Elmoo, between the store and the rider</title>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16587B"/></marker></defs>
+<rect class="lane lane-loja" x="0" y="6" width="1484" height="110" rx="18"/>
+<text class="lane-name" x="18" y="61.0">The store</text>
+<rect class="lane lane-entrega" x="0" y="124" width="1484" height="110" rx="18"/>
+<text class="lane-name" x="18" y="179.0">The rider</text>
+<g class="step s0"><rect x="124" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="136" y="41.0">01</text>
+<text x="136" y="57.0">Posts the</text>
+<text x="136" y="73.0">shift opening</text>
+</g>
+<g class="step s1"><rect x="274" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="286" y="159.0">02</text>
+<text x="286" y="175.0">Confirms</text>
+<text x="286" y="191.0">on the phone</text>
+</g>
+<g class="step s1"><rect x="424" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="436" y="159.0">03</text>
+<text x="436" y="175.0">Arrives and</text>
+<text x="436" y="191.0">scans the QR</text>
+</g>
+<g class="step s0"><rect x="574" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="586" y="41.0">04</text>
+<text x="586" y="61.0">Joins the queue,</text>
+<text x="586" y="77.0">on the TV and</text>
+<text x="586" y="93.0">the counter</text>
+</g>
+<g class="step s1"><rect x="724" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="736" y="159.0">05</text>
+<text x="736" y="175.0">Heads out</text>
+<text x="736" y="191.0">to deliver</text>
+</g>
+<g class="step s1"><rect x="874" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="886" y="159.0">06</text>
+<text x="886" y="175.0">Comes back,</text>
+<text x="886" y="191.0">scans again</text>
+</g>
+<g class="step s0"><rect x="1024" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="1036" y="41.0">07</text>
+<text x="1036" y="57.0">Closes</text>
+<text x="1036" y="73.0">the shift</text>
+</g>
+<g class="step s1"><rect x="1174" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="1186" y="159.0">08</text>
+<text x="1186" y="175.0">Sees the</text>
+<text x="1186" y="191.0">statement</text>
+</g>
+<g class="step s0"><rect x="1324" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="1336" y="41.0">09</text>
+<text x="1336" y="57.0">Pays by bank</text>
+<text x="1336" y="73.0">and records it</text>
+</g>
+<path class="arrow" d="M258,61.0 C266.0,61.0 266.0,179.0 272,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M408,179.0 L422,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M558,179.0 C566.0,179.0 566.0,61.0 572,61.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M708,61.0 C716.0,61.0 716.0,179.0 722,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M858,179.0 L872,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1008,179.0 C1016.0,179.0 1016.0,61.0 1022,61.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1158,61.0 C1166.0,61.0 1166.0,179.0 1172,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1308,179.0 C1316.0,179.0 1316.0,61.0 1322,61.0" marker-end="url(#seta)"/>
+<path class="arrow loop" d="M941.0,219.0 L941.0,264 L641.0,264 L641.0,104.0" marker-end="url(#seta)"/>
+<text class="loop-label" x="791.0" y="256" text-anchor="middle">back to the end of the queue</text>
+</svg>
             </div>
-            <p class="note"><strong>A clear limit:</strong> the restaurant pays through its own bank. Elmoo records what was agreed and doesn't move money.</p>
+            <p class="note">Riders who come back scan the QR code again and go to the end of the queue. The night runs on this loop until the shift ends.</p>
           </div>
         </section>
 
         <section class="block reveal">
           <div class="block-label">
-            <p class="eyebrow">The store</p>
+            <p class="eyebrow">Interface decisions</p>
+            <h2 class="display">Built for people glancing at the screen mid-rush.</h2>
+          </div>
+          <div>
+            <div class="cards">
+              <div class="card"><span class="num">01</span><h3>The screen doesn't jump</h3><p>The dashboard refreshes every 5 seconds. New content can't change the page size, or it would jump in front of whoever is looking.</p></div>
+              <div class="card"><span class="num">02</span><h3>No buttons that only say no</h3><p>"Schedule" only shows on shifts with open spots, and "Record arrival" only when the person can arrive. Otherwise, a notice takes the button's place.</p></div>
+              <div class="card"><span class="num">03</span><h3>The queue in plain sight</h3><p>The TV shows whose turn it is, who's next and the check-in QR code. Nobody needs to ask the counter.</p></div>
+              <div class="card"><span class="num">04</span><h3>Elmoo doesn't touch the money</h3><p>The store pays through its own bank, as it already did. The app records what was agreed and what was paid.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">From the test</p>
+            <h2 class="display">Scheduling from the counter wasn't in the plan.</h2>
+          </div>
+          <div>
+            <p>When one of the restaurants started using Elmoo, the list of riders was still on paper, and they hadn't joined the app yet. That led to two new pieces in the dashboard: scheduling straight from the shift card and recording arrivals from the counter.</p>
+            <div class="compare">
+              <div class="card"><h3>Before</h3><p>Only the rider, on their phone, could take a shift and join the queue.</p></div>
+              <div class="card"><h3>After</h3><p>The counter can also schedule riders and record the arrival of people who don't use the app yet.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">The brand</p>
+            <h2 class="display">A helmet, and two o's that become eyes.</h2>
+          </div>
+          <div>
+            <p>The symbol is a helmet, the rider's everyday gear. The name is written in lowercase, and the two o's in elmoo become the eyes. Red is the signature color, with cream alongside it.</p>
+            <div class="gallery g-2">
+              <div class="logo-card"><img src="../assets/img/elmoo-logo.svg" alt="The Elmoo logo" loading="lazy" /></div>
+              <div class="logo-card logo-card-red"><img src="../assets/img/elmoo-icone.svg" alt="The app icon: the cream helmet on red" loading="lazy" /></div>
+            </div>
+            <div class="swatches" aria-label="Brand colors">
+              <span class="swatch"><i style="background: #e52f1d"></i>#E52F1D</span>
+              <span class="swatch"><i style="background: #fcf1e8"></i>#FCF1E8</span>
+            </div>
+            <p>In the app, the helmet has gestures: it blinks when check-in works, looks around while loading and closes its eyes when the shift ends.</p>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">The store screens</p>
             <h2 class="display">From the shift to the counter.</h2>
           </div>
           <div class="gallery">
-            <figure><img src="../assets/img/elmoo-vagas.png" alt="Shift openings by day, with how many spots are filled" loading="lazy" /><figcaption>The week's shift openings</figcaption></figure>
-            <figure><img src="../assets/img/elmoo-balcao.png" alt="The counter view: the live shift, who hasn't arrived and the dispatch order" loading="lazy" /><figcaption>The counter: who hasn't arrived and the dispatch order</figcaption></figure>
-            <figure><img src="../assets/img/elmoo-tv.png" alt="The in-store screen, with the check-in QR code and the queue" loading="lazy" /><figcaption>The in-store screen: riders scan the QR code and join the queue</figcaption></figure>
+            <figure><img src="../assets/img/elmoo-vagas.png" alt="Shift openings by day, with how many spots are filled" loading="lazy" /><figcaption>The week's shifts: each time slot shows how many people confirmed.</figcaption></figure>
+            <figure><img src="../assets/img/elmoo-balcao.png" alt="The counter view: the live shift, who hasn't arrived and the dispatch order" loading="lazy" /><figcaption>The counter: who hasn't arrived and the dispatch order.</figcaption></figure>
+            <figure><img src="../assets/img/elmoo-tv.png" alt="The in-store screen, with the check-in QR code and the queue" loading="lazy" /><figcaption>The in-store TV: riders scan the QR code and join the queue.</figcaption></figure>
           </div>
         </section>
 
         <section class="block reveal">
           <div class="block-label">
-            <p class="eyebrow">The rider</p>
-            <h2 class="display">The queue and the statement on the phone.</h2>
+            <p class="eyebrow">On the phone</p>
+            <h2 class="display">The rider's queue and statement.</h2>
           </div>
           <div class="gallery">
             <div class="gallery g-2 phones">
@@ -88,16 +217,10 @@
         </section>
 
         <section class="block reveal">
-          <div class="block-label">
-            <p class="eyebrow">The brand</p>
-            <h2 class="display">Elmoo</h2>
-          </div>
+          <div class="block-label"><h2 class="display">Where it stands</h2></div>
           <div>
-            <p>I designed the brand and the app icon. Red is the main color and marks the action buttons.</p>
-            <div class="gallery">
-              <div class="logo-card"><img src="../assets/img/elmoo-logo.svg" alt="The Elmoo logo" loading="lazy" /></div>
-            </div>
-            <p class="note">Elmoo is still in development and is currently being tested with 3 businesses. The product is in Portuguese. Screens show a sample store, Forno da Vila.</p>
+            <p class="callout">Elmoo is still in development and is currently being tested with 3 businesses.</p>
+            <p class="note">The product is in Portuguese. Screens show a sample store, Forno da Vila, with made-up data.</p>
           </div>
         </section>
 

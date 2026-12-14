@@ -33,9 +33,10 @@
         <h1 class="display case-title">Elmoo</h1>
         <p class="lead">Um sistema para restaurantes organizarem os próprios entregadores, do turno ao acerto.</p>
         <dl class="sheet">
+          <div><dt>Ano</dt><dd>2026</dd></div>
           <div><dt>Status</dt><dd>Em desenvolvimento, em teste com 3 estabelecimentos</dd></div>
           <div><dt>Papel</dt><dd>Identidade visual e UI/UX</dd></div>
-          <div><dt>Telas</dt><dd>Painel da loja e app de quem entrega</dd></div>
+          <div><dt>Telas</dt><dd>Painel da loja, TV e app de quem entrega</dd></div>
           <div><dt>Equipe</dt><dd>Com a equipe de desenvolvimento</dd></div>
         </dl>
         <div class="case-cover">
@@ -48,36 +49,164 @@
 
       <div class="wrap">
         <section class="block reveal">
+          <div class="block-label"><h2 class="display">O contexto</h2></div>
+          <div>
+            <p>Restaurante com entrega própria tem uma noite inteira para organizar: quem está escalado, quem já chegou, quem sai primeiro e quanto cada um tem a receber no fim. O Elmoo nasceu para isso, e eu desenhei a marca e as telas.</p>
+            <h3 class="eyebrow">O objetivo</h3>
+            <p>Colocar a noite num lugar só, do turno ao acerto, sem mudar o jeito como a loja já paga os entregadores.</p>
+            <h3 class="eyebrow">Algumas das áreas do sistema</h3>
+            <div class="cards">
+              <div class="card"><h3>Escala</h3><p>As vagas de turno da semana</p></div>
+              <div class="card"><h3>Balcão</h3><p>A fila, quem está na rua e quem falta chegar</p></div>
+              <div class="card"><h3>TV da loja</h3><p>A vez de cada um e o QR do check-in</p></div>
+              <div class="card"><h3>Extrato</h3><p>O que cada entregador ganhou e recebeu</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block block-flow reveal">
           <div class="block-label">
-            <p class="eyebrow">O produto</p>
-            <h2 class="display">Dois lados da mesma noite.</h2>
+            <p class="eyebrow">O fluxo</p>
+            <h2 class="display">Uma noite, do turno ao acerto.</h2>
           </div>
           <div>
-            <p>O Elmoo é para o restaurante que tem os próprios entregadores. Ele organiza a noite inteira: quem está escalado, quem chegou, quem sai primeiro e quanto cada um tem a receber. Desenhei a marca e as telas dos dois lados.</p>
-            <div class="cards">
-              <div class="card"><h3>A loja</h3><p>publica as vagas de turno, acompanha a fila de saída e registra o acerto.</p></div>
-              <div class="card"><h3>Quem entrega</h3><p>vê os turnos, faz o check-in pelo QR da loja e acompanha o extrato no celular.</p></div>
+            <p>São três telas trabalhando juntas: o painel da loja, a TV no salão e o celular de quem entrega. O desenho abaixo mostra quem faz o quê em cada momento da noite.</p>
+          </div>
+          <div class="flow-full">
+            <div class="flow" tabindex="0" role="group" aria-label="Fluxo de uma noite">
+<svg class="flow-svg" viewBox="0 0 1484 286" role="img" aria-labelledby="fluxo-titulo" xmlns="http://www.w3.org/2000/svg">
+<title id="fluxo-titulo">O fluxo de uma noite no Elmoo, entre a loja e quem entrega</title>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16587B"/></marker></defs>
+<rect class="lane lane-loja" x="0" y="6" width="1484" height="110" rx="18"/>
+<text class="lane-name" x="18" y="61.0">A loja</text>
+<rect class="lane lane-entrega" x="0" y="124" width="1484" height="110" rx="18"/>
+<text class="lane-name" x="18" y="179.0">Quem entrega</text>
+<g class="step s0"><rect x="124" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="136" y="41.0">01</text>
+<text x="136" y="57.0">Publica a vaga</text>
+<text x="136" y="73.0">do turno</text>
+</g>
+<g class="step s1"><rect x="274" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="286" y="159.0">02</text>
+<text x="286" y="175.0">Confirma</text>
+<text x="286" y="191.0">no celular</text>
+</g>
+<g class="step s1"><rect x="424" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="436" y="159.0">03</text>
+<text x="436" y="175.0">Chega e lê</text>
+<text x="436" y="191.0">o QR da TV</text>
+</g>
+<g class="step s0"><rect x="574" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="586" y="41.0">04</text>
+<text x="586" y="61.0">Entra na fila,</text>
+<text x="586" y="77.0">na TV e</text>
+<text x="586" y="93.0">no balcão</text>
+</g>
+<g class="step s1"><rect x="724" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="736" y="159.0">05</text>
+<text x="736" y="175.0">Sai para</text>
+<text x="736" y="191.0">a entrega</text>
+</g>
+<g class="step s1"><rect x="874" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="886" y="159.0">06</text>
+<text x="886" y="175.0">Volta e lê</text>
+<text x="886" y="191.0">o QR de novo</text>
+</g>
+<g class="step s0"><rect x="1024" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="1036" y="41.0">07</text>
+<text x="1036" y="57.0">Encerra</text>
+<text x="1036" y="73.0">o turno</text>
+</g>
+<g class="step s1"><rect x="1174" y="139.0" width="134" height="80" rx="12"/>
+<text class="num" x="1186" y="159.0">08</text>
+<text x="1186" y="175.0">Vê o extrato</text>
+<text x="1186" y="191.0">da noite</text>
+</g>
+<g class="step s0"><rect x="1324" y="21.0" width="134" height="80" rx="12"/>
+<text class="num" x="1336" y="41.0">09</text>
+<text x="1336" y="57.0">Paga pelo banco</text>
+<text x="1336" y="73.0">e registra</text>
+</g>
+<path class="arrow" d="M258,61.0 C266.0,61.0 266.0,179.0 272,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M408,179.0 L422,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M558,179.0 C566.0,179.0 566.0,61.0 572,61.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M708,61.0 C716.0,61.0 716.0,179.0 722,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M858,179.0 L872,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1008,179.0 C1016.0,179.0 1016.0,61.0 1022,61.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1158,61.0 C1166.0,61.0 1166.0,179.0 1172,179.0" marker-end="url(#seta)"/>
+<path class="arrow" d="M1308,179.0 C1316.0,179.0 1316.0,61.0 1322,61.0" marker-end="url(#seta)"/>
+<path class="arrow loop" d="M941.0,219.0 L941.0,264 L641.0,264 L641.0,104.0" marker-end="url(#seta)"/>
+<text class="loop-label" x="791.0" y="256" text-anchor="middle">volta para o fim da fila</text>
+</svg>
             </div>
-            <p class="note"><strong>Um limite claro:</strong> o restaurante faz o pagamento pelo banco dele. O Elmoo registra o combinado e não move dinheiro.</p>
+            <p class="note">Quem volta da entrega lê o QR de novo e entra no fim da fila. A noite gira nesse ciclo até o turno acabar.</p>
           </div>
         </section>
 
         <section class="block reveal">
           <div class="block-label">
-            <p class="eyebrow">A loja</p>
+            <p class="eyebrow">Decisões de interface</p>
+            <h2 class="display">Feito para quem olha a tela no meio do movimento.</h2>
+          </div>
+          <div>
+            <div class="cards">
+              <div class="card"><span class="num">01</span><h3>A tela não pula sozinha</h3><p>O painel se atualiza a cada 5 segundos. Trocar o conteúdo não pode mudar o tamanho da página, senão ela pula na frente de quem está olhando.</p></div>
+              <div class="card"><span class="num">02</span><h3>Botão que só recusa não aparece</h3><p>Escalar só aparece em vaga com lugar livre, e registrar a chegada, só quando a pessoa pode chegar. Fora disso, um aviso ocupa o lugar do botão.</p></div>
+              <div class="card"><span class="num">03</span><h3>A fila à vista de todos</h3><p>A TV mostra a vez, quem vem depois e o QR do check-in. Ninguém precisa perguntar ao balcão.</p></div>
+              <div class="card"><span class="num">04</span><h3>O Elmoo não mexe no dinheiro</h3><p>A loja paga pelo banco dela, como já fazia. O app registra o combinado e o que foi repassado.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">Do teste</p>
+            <h2 class="display">Escalar pelo balcão não estava no plano.</h2>
+          </div>
+          <div>
+            <p>Quando um dos restaurantes começou a usar o Elmoo, a lista de entregadores ainda estava no papel, e eles ainda não tinham entrado no app. Daí vieram duas peças novas no painel: escalar direto no cartão da vaga e registrar a chegada pelo balcão.</p>
+            <div class="compare">
+              <div class="card"><h3>Antes</h3><p>Só o próprio entregador, pelo celular, entrava na vaga e na fila.</p></div>
+              <div class="card"><h3>Depois</h3><p>O balcão também escala e registra a chegada de quem ainda não usa o app.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">A marca</p>
+            <h2 class="display">Um capacete, e dois o que viram olhos.</h2>
+          </div>
+          <div>
+            <p>O símbolo é um capacete, o objeto de quem entrega. A palavra vai em minúscula, e os dois o de elmoo fazem os olhos. O vermelho é a assinatura, e o creme acompanha.</p>
+            <div class="gallery g-2">
+              <div class="logo-card"><img src="assets/img/elmoo-logo.svg" alt="O logotipo do Elmoo" loading="lazy" /></div>
+              <div class="logo-card logo-card-red"><img src="assets/img/elmoo-icone.svg" alt="O ícone do app: o capacete creme sobre o vermelho" loading="lazy" /></div>
+            </div>
+            <div class="swatches" aria-label="As cores da marca">
+              <span class="swatch"><i style="background: #e52f1d"></i>#E52F1D</span>
+              <span class="swatch"><i style="background: #fcf1e8"></i>#FCF1E8</span>
+            </div>
+            <p>No app, o capacete ganhou gestos: pisca quando o check-in dá certo, procura com os olhos enquanto carrega e fecha os olhos quando o turno acaba.</p>
+          </div>
+        </section>
+
+        <section class="block reveal">
+          <div class="block-label">
+            <p class="eyebrow">As telas da loja</p>
             <h2 class="display">Da vaga ao balcão.</h2>
           </div>
           <div class="gallery">
-            <figure><img src="assets/img/elmoo-vagas.png" alt="As vagas de turno por dia, com quantos lugares estão preenchidos" loading="lazy" /><figcaption>As vagas de turno da semana</figcaption></figure>
-            <figure><img src="assets/img/elmoo-balcao.png" alt="O balcão: o turno no ar, quem falta chegar e a ordem de saída" loading="lazy" /><figcaption>O balcão: quem falta chegar e a ordem de saída</figcaption></figure>
-            <figure><img src="assets/img/elmoo-tv.png" alt="A tela da loja, com o QR para o check-in e a fila" loading="lazy" /><figcaption>A tela da loja: quem chega escaneia o QR e entra na fila</figcaption></figure>
+            <figure><img src="assets/img/elmoo-vagas.png" alt="As vagas de turno por dia, com quantos lugares estão preenchidos" loading="lazy" /><figcaption>As vagas da semana: cada horário mostra quantas pessoas confirmaram.</figcaption></figure>
+            <figure><img src="assets/img/elmoo-balcao.png" alt="O balcão: o turno no ar, quem falta chegar e a ordem de saída" loading="lazy" /><figcaption>O balcão: quem falta chegar e a ordem de saída.</figcaption></figure>
+            <figure><img src="assets/img/elmoo-tv.png" alt="A tela da loja, com o QR para o check-in e a fila" loading="lazy" /><figcaption>A TV da loja: quem chega lê o QR e entra na fila.</figcaption></figure>
           </div>
         </section>
 
         <section class="block reveal">
           <div class="block-label">
-            <p class="eyebrow">Quem entrega</p>
-            <h2 class="display">A fila e o extrato no celular.</h2>
+            <p class="eyebrow">No celular</p>
+            <h2 class="display">A fila e o extrato de quem entrega.</h2>
           </div>
           <div class="gallery">
             <div class="gallery g-2 phones">
@@ -88,16 +217,10 @@
         </section>
 
         <section class="block reveal">
-          <div class="block-label">
-            <p class="eyebrow">A marca</p>
-            <h2 class="display">Elmoo</h2>
-          </div>
+          <div class="block-label"><h2 class="display">Onde está hoje</h2></div>
           <div>
-            <p>Desenhei a marca e o ícone do app. O vermelho é a cor principal e aparece nos botões de ação.</p>
-            <div class="gallery">
-              <div class="logo-card"><img src="assets/img/elmoo-logo.svg" alt="O logotipo do Elmoo" loading="lazy" /></div>
-            </div>
-            <p class="note">O Elmoo ainda está em desenvolvimento e, hoje, em teste com 3 estabelecimentos. As telas usam uma loja de exemplo, a Forno da Vila.</p>
+            <p class="callout">O Elmoo ainda está em desenvolvimento e, hoje, em teste com 3 estabelecimentos.</p>
+            <p class="note">As telas usam uma loja de exemplo, a Forno da Vila, com dados inventados.</p>
           </div>
         </section>
 
